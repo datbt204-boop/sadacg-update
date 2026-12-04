@@ -1,10 +1,10 @@
 {
-  "version": "1.7.7",
-  "versionCode": 10707,
-  "releaseDate": "16/11/2026",
-  "title": "Bản Cập Nhật SaDacG v1.7.7",
-  "changelog": "* Gán Thửa (13) & Gán Loại Đất (2): Chỉ hiển thị popup thông báo kết quả, tắt hoàn toàn bảng cấu hình\n* Tạo Thửa: Tự động kích hoạt tính năng Dọn Rác GTP sau khi tạo thửa xong\n* Giao diện: Dịch thanh công cụ sang bên trái 65px, bố cục cân đối và đẹp mắt",
-  "downloadUrl": "https://github.com/datbt204-boop/sadacg-update/releases/download/v1.7.7/SaDacG_Setup.exe",
+  "version": "1.7.8",
+  "versionCode": 10708,
+  "releaseDate": "04/12/2026",
+  "title": "Bản Cập Nhật SaDacG v1.7.8",
+  "changelog": "* Giao diện mới đồng tông xanh gCadas: nút vẽ GDI+ có khung bo tròn mờ nhẹ sắc nét, chữ đen rõ ràng, phân tách 4 nhóm kèm icon vector trực quan, thu gọn nút cập nhật thành biểu tượng ⟳\n* Ghim (Dock) ngang trực tiếp vào MicroStation V8i có la bàn kéo thả giống gCadas (chỉ ghim Trên/Dưới)\n* Tự động sắp xếp bố cục chuẩn sau khi cài đặt/cập nhật: tự thu gọn (Unpin) gCadas lên cạnh trên và ghim ngang SaDacG ngay bên dưới (kèm menu chuột phải khôi phục nhanh bố cục chuẩn)\n* Tự động kết nối CSDL (.gtp) ngay khi mở tờ bản đồ (.dgn) và giữ nút xanh lá ✓ Đã Kết Nối GTP",
+  "downloadUrl": "https://github.com/datbt204-boop/sadacg-update/releases/download/v1.7.8/SaDacG_Setup.exe",
   "isRequired": false,
-  "fileSize": 1184256
+  "fileSize": 1204224
 }
