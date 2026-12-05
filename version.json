@@ -1,10 +1,10 @@
 {
-  "version": "1.7.8",
-  "versionCode": 10708,
-  "releaseDate": "04/12/2026",
-  "title": "Bản Cập Nhật SaDacG v1.7.8",
-  "changelog": "* Giao diện mới đồng tông xanh gCadas: nút vẽ GDI+ có khung bo tròn mờ nhẹ sắc nét, chữ đen rõ ràng, phân tách 4 nhóm kèm icon vector trực quan, thu gọn nút cập nhật thành biểu tượng ⟳\n* Ghim (Dock) ngang trực tiếp vào MicroStation V8i có la bàn kéo thả giống gCadas (chỉ ghim Trên/Dưới)\n* Tự động sắp xếp bố cục chuẩn sau khi cài đặt/cập nhật: tự thu gọn (Unpin) gCadas lên cạnh trên và ghim ngang SaDacG ngay bên dưới (kèm menu chuột phải khôi phục nhanh bố cục chuẩn)\n* Tự động kết nối CSDL (.gtp) ngay khi mở tờ bản đồ (.dgn) và giữ nút xanh lá ✓ Đã Kết Nối GTP",
-  "downloadUrl": "https://github.com/datbt204-boop/sadacg-update/releases/download/v1.7.8/SaDacG_Setup.exe",
+  "version": "1.7.9",
+  "versionCode": 10709,
+  "releaseDate": "05/12/2026",
+  "title": "Bản Cập Nhật SaDacG v1.7.9",
+  "changelog": "* Khóa cứng chiều cao thanh SaDacG đúng 1 dòng gọn trên cả Win 10 & Win 11 (khắc phục lỗi phình khung chiếm nửa màn hình trên máy mới)\n* Thu gọn bố cục nút bấm để hiển thị đủ 100% nút trên màn hình laptop 1366x768 và Win 11 DPI 150%\n* Giữ nguyên thanh gCadas (không tự động ẩn/thu gọn khi khởi động)\n* Dọn sạch xung đột .ucf (%undef MS_DGNAPPS) và không ghi đè thư viện trong thư mục gCadas\n* Tối ưu tự động kết nối CSDL (.gtp) an toàn, không xung đột khi mở bản vẽ",
+  "downloadUrl": "https://github.com/datbt204-boop/sadacg-update/releases/download/v1.7.9/SaDacG_Setup.exe",
   "isRequired": false,
-  "fileSize": 1204224
+  "fileSize": 1206784
 }
