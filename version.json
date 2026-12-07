@@ -1,10 +1,10 @@
 {
-  "version": "1.8.0",
-  "versionCode": 10800,
-  "releaseDate": "05/12/2026",
-  "title": "Bản Cập Nhật SaDacG v1.8.0",
-  "changelog": "* Khắc phục triệt để lỗi thanh SaDacG bị ghim dọc bên trái (bỏ qua layout UPF cũ lỗi và tự động đưa về ngang 1 dòng gọn ở cạnh trên trên cả Win 10 & Win 11)\n* Thêm hộp thoại xác nhận (OK/Cancel) trước khi chạy chức năng Vẽ Nhãn ĐC để tránh bấm nhầm\n* Giữ nguyên thanh gCadas (không tự động ẩn/thu gọn khi khởi động) và dọn sạch xung đột .ucf trên mọi máy",
-  "downloadUrl": "https://github.com/datbt204-boop/sadacg-update/releases/download/v1.8.0/SaDacG_Setup.exe",
+  "version": "1.8.1",
+  "versionCode": 10801,
+  "releaseDate": "07/12/2026",
+  "title": "Bản Cập Nhật SaDacG v1.8.1",
+  "changelog": "* Tăng cỡ chữ trên thanh công cụ SaDacG lớn và rõ nét hơn (Segoe UI Semibold 9.25pt / 9pt Bold)\n* Tăng nhẹ chiều cao nút (28px) và thanh dock 1 dòng (34px) cân đối trên cả Win 10 & Win 11\n* Giữ nguyên thanh gCadas và hộp thoại xác nhận khi chạy Vẽ Nhãn ĐC",
+  "downloadUrl": "https://github.com/datbt204-boop/sadacg-update/releases/download/v1.8.1/SaDacG_Setup.exe",
   "isRequired": false,
   "fileSize": 1207296
 }
